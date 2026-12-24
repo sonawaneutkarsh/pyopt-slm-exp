@@ -94,11 +94,14 @@ python build_pyopt_dataset.py --split v1.1 --out data/v1.1   # reproduce the pub
 pip install -r requirements.txt     # pytest only; the scripts use the standard library
 pytest                              # rebuild check, leakage check, scorer tests
 python evaluate.py --test data/v1.1/pyopt_test.jsonl --train data/v1.1/pyopt_train.jsonl \
-    results/v1.1/base_outputs.jsonl results/v1.1/finetuned_outputs.jsonl [--timing notebook]
+    results/v1.1/base_outputs.jsonl results/v1.1/finetuned_outputs.jsonl
 ```
 
-Training needs a CUDA GPU: install `requirements-train.txt` (the versions of the
-recorded run) and run `pyopt.ipynb`. The notebook reads `PYOPT_DATA_DIR` (default
+Append `--timing notebook` to the scoring command for optional timing measurements.
+
+Training needs a CUDA GPU. Install `requirements-train.txt` and run `pyopt.ipynb`.
+The requirements file documents two compatibility changes from the recorded run.
+The notebook reads `PYOPT_DATA_DIR` (default
 `data`, the v1.2 split) and writes to `PYOPT_OUT_DIR` (default `results/v1.2`).
 Its saved outputs are from the original v1.1 run; it was cleaned afterwards but
 not re-executed.

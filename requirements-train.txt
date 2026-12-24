@@ -1,8 +1,10 @@
-# Environment of the recorded fine-tuning run (Kaggle, Python 3.12.13, 2x Tesla T4, CUDA 12.8).
-# Versions printed by the notebook:
+# Compatible training environment for Python 3.12 on Linux.
+# The recorded Kaggle run reported Transformers 5.10.1 and Torch 2.13.0.
+# Unsloth 2026.9.11 requires Transformers <=5.5.0 and Torch <2.13.0.
+# Torch 2.11.0 also matches the recorded Triton 3.6.0 on Linux.
 unsloth==2026.9.11
-transformers==5.10.1
-torch==2.13.0
+transformers==4.57.6
+torch==2.11.0
 triton==3.6.0
 xformers==0.0.35
 # Not printed by the notebook. Ranges are the ones unsloth 2026.9.11 declares on PyPI;
