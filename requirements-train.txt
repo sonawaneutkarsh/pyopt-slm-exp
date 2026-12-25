@@ -3,7 +3,7 @@
 # Unsloth 2026.9.11 requires Transformers <=5.5.0 and Torch <2.13.0.
 # Torch 2.11.0 also matches the recorded Triton 3.6.0 on Linux.
 unsloth==2026.9.11
-transformers==4.57.6
+transformers==5.25.0
 torch==2.11.0
 triton==3.6.0
 xformers==0.0.35
